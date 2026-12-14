@@ -1,3 +1,1 @@
-﻿import { ListaVideojuegosScreen } from "@/modules/videojuegos/presentation/screens/ListaVideojuegosScreen";
-
-export default ListaVideojuegosScreen;
+import ListaVideojuegosScreen from "../modules/videojuegos/presentation/screens/ListaVideojuegosScreen"; export default ListaVideojuegosScreen;
